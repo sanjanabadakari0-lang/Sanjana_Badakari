@@ -1,0 +1,79 @@
+*{
+    box-sizing: border-box;
+}
+.body{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+}
+h1{
+    font-family: 'poppins',sans-serif;
+    font-weight: 50px;
+}
+p{
+    font-family: 'poppins',sans-serif;
+    font-size: 15px;
+    font-weight: 50px;
+    line-height: 1.7;
+    color: rgb(21,20,20);
+}
+
+.navbar{
+   text-align: right;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    list-style: none;
+    font-size: larger;
+    font-weight: 50px;
+    font-style: normal;
+    background-color: rgb(247,247,247);
+    box-shadow: 5px;
+    box-sizing: 10px;
+    }
+.nav-links{
+    color: rgb(63,60,60);
+    font-style: normal;
+    font-weight: 500;
+    margin-left: 25px;
+    text-decoration: none;
+}
+.name{
+    font-weight: 600;
+    color: rgb(31,25,187);
+    text-decoration: none;
+}
+.btn{
+    background-color: brown;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-center 0.3s ease;
+}
+.about{
+    text-align: center;
+    padding: 60px 20px;
+}
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+    max-width: 2000px;
+    margin: 0 auto;
+}
+.card{
+    background-color: rgb(227,238,238);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgb(135,135,135);
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+h2{
+    text-align: center;
+    
+}
